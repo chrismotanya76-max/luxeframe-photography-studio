@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Chris</title>
+  <meta name="description" content="Explore website projects built by Chris for businesses, creatives, organizations and brands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Chris<span>.</span></a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="btn btn-mobile">Let's Work</a>
+      </nav>
+
+      <a href="contact.html" class="btn nav-cta desktop-only">Let's Work</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container reveal">
+        <p class="section-tag">Portfolio</p>
+        <h1>My Projects</h1>
+        <p>A selection of website concepts and builds designed to look polished, useful and client-ready.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-buttons reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="business">Business</button>
+          <button class="filter-btn" data-filter="portfolio">Portfolio</button>
+          <button class="filter-btn" data-filter="restaurant">Restaurant</button>
+          <button class="filter-btn" data-filter="creative">Creative</button>
+          <button class="filter-btn" data-filter="organization">Organization</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal filter-item restaurant business" data-title="Kuku Jamboo" data-category="Restaurant Website" data-description="A bold local food website designed for visibility, mobile browsing and clean ordering presentation.">
+            <img src="assets/images/project-kukujamboo.jpg" alt="Kuku Jamboo project" />
+            <div class="project-card-content">
+              <span class="project-tag">Restaurant</span>
+              <h3>Kuku Jamboo</h3>
+              <p>Modern restaurant website concept with strong branding and mobile-first layout.</p>
+              <div class="project-meta">HTML • CSS • JavaScript</div>
+              <button class="text-link open-modal">View Project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal filter-item organization" data-title="Rotaract Club Website" data-category="Organization Website" data-description="A clean organizational website created to improve structure, credibility and public presentation.">
+            <img src="assets/images/project-rotaract.jpg" alt="Rotaract website project" />
+            <div class="project-card-content">
+              <span class="project-tag">Organization</span>
+              <h3>Rotaract Club</h3>
+              <p>A polished and modern website for a university-based community service club.</p>
+              <div class="project-meta">HTML • CSS • JavaScript</div>
+              <button class="text-link open-modal">View Project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal filter-item creative portfolio" data-title="LuxeFrame Studio" data-category="Photography Portfolio" data-description="An elegant photography studio website designed to feel premium, artistic and visually immersive.">
+            <img src="assets/images/project-photography.jpg" alt="Photography studio project" />
+            <div class="project-card-content">
+              <span class="project-tag">Creative</span>
+              <h3>LuxeFrame Studio</h3>
+              <p>Editorial-style portfolio website built for premium visual storytelling.</p>
+              <div class="project-meta">HTML • CSS • JavaScript</div>
+              <button class="text-link open-modal">View Project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal filter-item business" data-title="Rental Listing Platform" data-category="Business Platform" data-description="A rental and hostel listing interface focused on structure, search visibility and user browsing flow.">
+            <img src="assets/images/project-hostel.jpg" alt="Hostel listing website" />
+            <div class="project-card-content">
+              <span class="project-tag">Business</span>
+              <h3>Rental Listing</h3>
+              <p>Listing website concept for rentals, student housing and local accommodation.</p>
+              <div class="project-meta">HTML • CSS • JavaScript</div>
+              <button class="text-link open-modal">View Project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal filter-item business" data-title="Business Landing Page" data-category="Landing Page" data-description="A sleek promotional landing page designed for local businesses and service providers.">
+            <img src="assets/images/project-landingpage.jpg" alt="Landing page project" />
+            <div class="project-card-content">
+              <span class="project-tag">Business</span>
+              <h3>Business Landing Page</h3>
+              <p>Focused website layout for promotions, offers and simple service presentation.</p>
+              <div class="project-meta">HTML • CSS • JavaScript</div>
+              <button class="text-link open-modal">View Project</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal filter-item portfolio creative" data-title="Creative Portfolio Website" data-category="Portfolio Website" data-description="A clean, premium portfolio concept for freelancers, designers or digital creators.">
+            <img src="assets/images/project-portfolio.jpg" alt="Portfolio project" />
+            <div class="project-card-content">
+              <span class="project-tag">Portfolio</span>
+              <h3>Creative Portfolio</h3>
+              <p>Personal portfolio website designed for visual credibility and client attraction.</p>
+              <div class="project-meta">HTML • CSS • JavaScript</div>
+              <button class="text-link open-modal">View Project</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div class="project-modal" id="projectModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <h2 id="modalTitle">Project Title</h2>
+      <p class="modal-category" id="modalCategory">Category</p>
+      <p id="modalDescription">Project description goes here.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">Chris<span>.</span></a>
+        <p class="footer-text">Building modern, premium websites for businesses, creatives and organizations.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:youremail@example.com">youremail@example.com</a></li>
+          <li><a href="https://wa.me/254700000000" target="_blank">WhatsApp</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Chris. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

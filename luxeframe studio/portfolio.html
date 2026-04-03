@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | LuxeFrame Studio</title>
+  <meta name="description" content="Explore the LuxeFrame Studio photography portfolio featuring weddings, portraits, graduation shoots, lifestyle photography, events, and commercial work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">LuxeFrame <span>Studio</span></a>
+
+      <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary nav-cta">Book a Session</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero page-hero-portfolio">
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Our Portfolio</h1>
+        <p>
+          A collection of meaningful, polished, and cinematic imagery created across
+          weddings, portraits, milestone sessions, live events, and commercial campaigns.
+        </p>
+      </div>
+    </section>
+
+    <!-- FILTER -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="weddings">Weddings</button>
+          <button class="filter-btn" data-filter="portraits">Portraits</button>
+          <button class="filter-btn" data-filter="graduation">Graduation</button>
+          <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+          <button class="filter-btn" data-filter="events">Events</button>
+          <button class="filter-btn" data-filter="commercial">Commercial</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-item reveal" data-category="weddings">
+            <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1000&q=80" alt="Wedding editorial photography" />
+            <div class="gallery-overlay">
+              <span>Weddings</span>
+              <h3>Editorial Ceremony</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="portraits">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1000&q=80" alt="Portrait photography" />
+            <div class="gallery-overlay">
+              <span>Portraits</span>
+              <h3>Soft Light Portrait</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="graduation">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80" alt="Graduation photography" />
+            <div class="gallery-overlay">
+              <span>Graduation</span>
+              <h3>Milestone Session</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="lifestyle">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=80" alt="Lifestyle photography" />
+            <div class="gallery-overlay">
+              <span>Lifestyle</span>
+              <h3>Quiet Storytelling</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="events">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=80" alt="Event photography" />
+            <div class="gallery-overlay">
+              <span>Events</span>
+              <h3>Live Atmosphere</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="commercial">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=80" alt="Commercial photography" />
+            <div class="gallery-overlay">
+              <span>Commercial</span>
+              <h3>Brand Presence</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="weddings">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=80" alt="Wedding couple session" />
+            <div class="gallery-overlay">
+              <span>Weddings</span>
+              <h3>Golden Hour Couple</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="portraits">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1000&q=80" alt="Creative portrait session" />
+            <div class="gallery-overlay">
+              <span>Portraits</span>
+              <h3>Editorial Confidence</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="graduation">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1000&q=80" alt="Graduation cap and gown session" />
+            <div class="gallery-overlay">
+              <span>Graduation</span>
+              <h3>Campus Legacy</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="lifestyle">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80" alt="Lifestyle storytelling" />
+            <div class="gallery-overlay">
+              <span>Lifestyle</span>
+              <h3>Everyday Elegance</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="events">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80" alt="Event crowd photography" />
+            <div class="gallery-overlay">
+              <span>Events</span>
+              <h3>Energy & Detail</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="commercial">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80" alt="Brand commercial content" />
+            <div class="gallery-overlay">
+              <span>Commercial</span>
+              <h3>Creative Campaign</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="weddings">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80" alt="Wedding details photography" />
+            <div class="gallery-overlay">
+              <span>Weddings</span>
+              <h3>Details & Texture</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="portraits">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=1000&q=80" alt="Studio portrait photography" />
+            <div class="gallery-overlay">
+              <span>Portraits</span>
+              <h3>Studio Character</h3>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="lifestyle">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b5bb?auto=format&fit=crop&w=1000&q=80" alt="Lifestyle fashion portrait" />
+            <div class="gallery-overlay">
+              <span>Lifestyle</span>
+              <h3>Styled Movement</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close image preview">&times;</button>
+    <img src="" alt="Expanded portfolio preview" class="lightbox-image" />
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">LuxeFrame <span>Studio</span></a>
+        <p class="footer-text">
+          Premium imagery for modern love stories, polished portraits, milestone sessions,
+          events, and brand storytelling.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+254700123456">+254 700 123 456</a></li>
+          <li><a href="mailto:hello@luxeframestudio.com">hello@luxeframestudio.com</a></li>
+          <li>Nairobi, Kenya</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow</h4>
+        <ul class="footer-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 LuxeFrame Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
